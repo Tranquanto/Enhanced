@@ -1,7 +1,7 @@
 {
   "description": "Illumination",
   "supported_items": "#minecraft:enchantable/head_armor",
-  "weight": 2,
+  "weight": 6,
   "max_level": 5,
   "min_cost": {
     "base": 5,
